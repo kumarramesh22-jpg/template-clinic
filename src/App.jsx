@@ -4,22 +4,24 @@ import {
   CheckCircle,
   MessageCircle,
   Clock,
-  Award,
-  ArrowRight,
-} from 'lucide-react';
-
-// ==========================================
-// 1. EDIT ONLY THIS SECTION FOR EACH CLIENT
-// ==========================================
 const CLIENT_DATA = {
-  category: 'coaching', // "coaching" | "clinic" | "business"
-  themeColor: 'bg-blue-600', // Try: "bg-blue-600", "bg-emerald-600", "bg-orange-600"
-  textAccent: 'text-blue-600',
-  businessName: 'Apex Achievers Academy',
-  tagline:
-    'Best Coaching for SSC, Banking, EAMCET & School Maths in Hanamkonda',
-  phone: '919876543210', // Client's WhatsApp number with 91
-  address: 'Main Road, Subedari, Hanamkonda, Telangana',
+  category: "clinic",
+  themeColor: "bg-slate-900",
+  textAccent: "text-slate-900",
+  businessName: "Sri Sai Multi-Specialty Clinic & Diagnostics",
+  tagline: "Trusted Dental, Skin & General Healthcare in Hanamkonda",
+  phone: "919963088662",
+  address: "Nakkalagutta Main Road, Hanamkonda, Telangana",
+  timings: "Mon - Sun: 9:00 AM – 9:00 PM",
+  offerBadge: "Online Appointment Booking • Zero Waiting Time",
+  services: [
+    { title: "Dental & Root Canal Care", desc: "Painless modern dental treatments and digital X-rays.", price: "₹300 Consultation" },
+    { title: "Skin & Hair Clinic", desc: "Advanced dermatology and hair restoration therapies.", price: "₹400 Consultation" },
+    { title: "Full Body Health Checkup", desc: "Complete blood profile, thyroid, diabetes & ECG package.", price: "₹1,499 Package" }
+  ],
+  showQuiz: false
+};
+
   timings: 'Mon - Sat: 7:00 AM – 8:00 PM',
   offerBadge: 'Admissions Open for 2026–27 Batch • Free Demo Class',
   services: [
